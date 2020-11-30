@@ -1,6 +1,6 @@
 # Einführung
 
-PSUntis ist ein [PowerShell-Modul PSUntis](https://www.powershellgallery.com/packages/PsUntis) für die Nutzung von Untis auf Kommandozeilenebene. 
+PSUntis ist ein [PowerShell-Modul](https://www.powershellgallery.com/packages/PsUntis) für die Nutzung von Untis auf Kommandozeilenebene. 
 
 ## Die Untis-Kommandzeile
 
