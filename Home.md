@@ -37,8 +37,8 @@ Mit Untis kannst Du Daten als GPU-Dateien exportieren, dies sind CSV-Dateien. Je
 
 	Beispiele:
 
-	+ `"c:\Programme\Untis\2020\Untis" DB~40042~2020-2021~1 /exp001=c:\daten\GPU001.txt /user=Administrator /pw=qwertz`
-	+ `"c:\Programme\Untis\2020\Untis" DB~40042~2020-2021~1 /exp*=c:\daten /user=Administrator /pw=qwertz`
+	+ `"c:\Programme\Untis\2020\Untis" DB~12345~2020-2021~1 /exp001=c:\daten\GPU001.txt /user=Administrator /pw=qwertz`
+	+ `"c:\Programme\Untis\2020\Untis" DB~12345~2020-2021~1 /exp*=c:\daten /user=Administrator /pw=qwertz`
 
 Diese Kommandozeilenbefehle sind im Cmdlet [[Start-UntisExport|start-untisexport]] gekapselt.
 	
@@ -66,7 +66,7 @@ Mit Untis kannst Du Daten als XML-Datei exportieren ([siehe offizielle XSD](http
 
 	Beispiel:
 
-	+ `"c:\Programme\Untis\2020\Untis" DB~40042~2020-2021~1 /xml=c:\daten\export.xml /user=Administrator /pw=qwertz`
+	+ `"c:\Programme\Untis\2020\Untis" DB~12345~2020-2021~1 /xml=c:\daten\export.xml /user=Administrator /pw=qwertz`
 
 Diese Kommandozeilenbefehle sind ebenfalls im Cmdlet [[Start-UntisExport|start-untisexport]] gekapselt.
 
@@ -84,6 +84,6 @@ Mit Untis MultiUser kannst Du eine GPN-Datei als Backup Deiner Untis-Datenbank e
 
 	Beispiel:
 
-	+ `"c:\Programme\Untis\2020\Untis" DB~40042~2020-2021~1 /backup=c:\daten\backup.gpn /user=Administrator /pw=qwertz` 
+	+ `"c:\Programme\Untis\2020\Untis" DB~12345~2020-2021~1 /backup=c:\daten\backup.gpn /user=Administrator /pw=qwertz` 
 
 Dieser Kommandozeilenbefehl ist im Cmdlet [[Start-UntisBackup|start-untisbackup]] gekapselt.
