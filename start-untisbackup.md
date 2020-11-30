@@ -27,7 +27,7 @@ Bitte beachte, dass die Eingabe des Kennworts beim Parameter `-Password` einen [
 Erstellen einer Backup-Datei aus einer Untis-Datenbank.
 
 ```
-Start-UntisBackup -SchoolNo 12345-SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -BackupFile c:\output\backup.gpn
+Start-UntisBackup -SchoolNo 12345 -SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -BackupFile c:\output\backup.gpn
 ```
 
 ## Parameter
