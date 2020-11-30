@@ -80,7 +80,7 @@ Start-UntisExport -File beispiel.gpn -Date 2009-07-11 -OutputFolder c:\output -O
 Export aller GPU-Dateien aus einer Untis-Datenbank.
 
 ```
-Start-UntisExport -SchoolNo 40042 -SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -OutputFolder c:\output -OutputType GPU
+Start-UntisExport -SchoolNo 12345 -SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -OutputFolder c:\output -OutputType GPU
 ```
 
 ### Beispiel 7
@@ -88,7 +88,7 @@ Start-UntisExport -SchoolNo 40042 -SchoolYear 2020-2021 -User Administrator -Pas
 Export der GPU-Dateien `GPU001.txt` (Stundenplandaten) und `GPU002.txt` (Unterrichtsdaten) aus einer Untis-Datenbank für das Datum 11.07.2009. Es werden alle Daten der Periode exportiert, in der das Datum liegt.  
 
 ```
-Start-UntisExport -SchoolNo 40042 -SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -Date 2009-07-11 -OutputFolder c:\output -OutputType GPU001,GPU002
+Start-UntisExport -SchoolNo 12345 -SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -Date 2009-07-11 -OutputFolder c:\output -OutputType GPU001,GPU002
 ```
 	
 ## Parameter
