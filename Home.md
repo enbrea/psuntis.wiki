@@ -72,7 +72,7 @@ Diese Kommandozeilenbefehle sind ebenfalls im Cmdlet [[Start-UntisExport|Cmdlet-
 
 ### Backup-Datei
 
-Mit Untis MultiUser kannst Du eine GPN-Datei als Backup Deiner Untis-Datenbank erzeugen lassen. Du hast zwei Möglichkeiten, um eine Backupdatei zu erstellen:
+Mit Untis MultiUser kannst Du eine gpn-Datei als Backup Deiner Untis-Datenbank erzeugen lassen. Du hast zwei Möglichkeiten, um eine Backupdatei zu erstellen:
 
 1. Du kannst das Backup interaktiv aus Untis heraus erstellen (siehe `Datei > Datenexport in gpn-Datei`). 
 
