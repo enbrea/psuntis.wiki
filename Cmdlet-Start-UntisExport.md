@@ -12,8 +12,8 @@ Start-UntisExport
 ```
 ```
 Start-UntisExport 
-    [-SchoolNo] <String>
-    [-SchoolYear] <String>
+    -SchoolNo <String>
+    -SchoolYear <String>
     [-Version <Int>]
     [-User] <String>
     [-Password] <SecureString>
