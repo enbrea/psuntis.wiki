@@ -119,7 +119,7 @@ Start-UntisExport -SchoolNo 12345 -SchoolYear 2020-2021 -User Administrator -Pas
 
 + ``-Date``
 
-    Bei einer Untis-Datei oder Untis-Datenbank mit mehr als einer Periode das Datum in der Form YYYY-MM-TT. Diese Angabe ist optional.
+    Bei einer Untis-Datei oder Untis-Datenbank mit mehr als einer Periode ein Datum in der Form YYYY-MM-TT, das einen Zeitpunkt innerhalb der gewünschten Periode definiert. Diese Angabe ist optional. Standardmäßig werden die Daten der zuletzt in Untis ausgewählten Periode exportiert.
 
 + ``-BackupFile``
 	
