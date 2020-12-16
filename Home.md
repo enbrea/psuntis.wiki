@@ -6,7 +6,7 @@ PSUntis ist ein [PowerShell-Modul](https://www.powershellgallery.com/packages/Ps
 
 ### GPU-Export
 
-Mit Untis kannst Du Daten als GPU-Dateien exportieren, dies sind CSV-Dateien. Jede GPU-Datei deckt einen bestimmten Datenaspekt von Untis ab (z.B. werden in der Datei `GPU14.txt` die Vertretungen exportiert). Du hast zwei Möglichkeiten, um GPU-Dateien mit Untis zu erstellen:
+Mit Untis kannst Du Daten als GPU-Dateien exportieren, dies sind CSV-Dateien. Jede GPU-Datei deckt einen bestimmten Datenaspekt von Untis ab (z.B. werden in der Datei `GPU014.txt` die Vertretungen exportiert). Du hast zwei Möglichkeiten, um GPU-Dateien mit Untis zu erstellen:
 
 1. Du kannst die GPU-Dateien interaktiv aus Untis heraus erstellen (siehe `Datei > Import/Export > Export TXT Datei`). Es empfiehlt sich, die Option `Encoding: UTF-8` zu aktivieren.
 
