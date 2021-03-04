@@ -77,13 +77,21 @@ Start-UntisExport -File beispiel.gpn -Date 2009-07-11 -OutputFolder c:\output -O
 
 ### Beispiel 6
 
+Export aller GPU-Dateien und der XML-Datei für das heutige Datum. Es werden alle Daten der Periode exportiert, in der das Datum liegt.  
+
+```
+Start-UntisExport -File beispiel.gpn -Date $(Get-Date -f yyyy-MM-dd) -OutputFolder c:\output -OutputType GPU,XML
+```
+
+### Beispiel 7
+
 Export aller GPU-Dateien aus einer Untis-Datenbank.
 
 ```
 Start-UntisExport -SchoolNo 12345 -SchoolYear 2020-2021 -User Administrator -Password (ConvertTo-SecureString 'qwertz' -AsPlainText -Force) -OutputFolder c:\output -OutputType GPU
 ```
 
-### Beispiel 7
+### Beispiel 8
 
 Export der GPU-Dateien `GPU001.txt` (Stundenplandaten) und `GPU002.txt` (Unterrichtsdaten) aus einer Untis-Datenbank für das Datum 11.07.2009. Es werden alle Daten der Periode exportiert, in der das Datum liegt.  
 
