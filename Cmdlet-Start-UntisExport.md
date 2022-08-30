@@ -25,7 +25,7 @@ Start-UntisExport
 
 ## Beschreibung
 
-Das Cmdlet `Start-UntisExport` kapselt den Untis-Komandozeilenbefehl zum Exportieren von Daten als GPU-Dateien oder XML-Datei. `Start-UntisExport` unterstützt Untis in den Versionen 2017 bis 2021.
+Das Cmdlet `Start-UntisExport` kapselt den Untis-Komandozeilenbefehl zum Exportieren von Daten als GPU-Dateien oder XML-Datei. `Start-UntisExport` unterstützt Untis in den Versionen 2017 bis 2023.
 
 Beim Aufruf wird zunächst eine Kopie der gpn-Datei bzw. ein Backup der Untis-Datenbank erstellt, um ein transaktionelles Verhalten beim Export mehrerer Dateien zu ermöglichen und um den Einluss auf operative Daten möglichst gering zu halten.
 
