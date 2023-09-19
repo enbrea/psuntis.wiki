@@ -14,16 +14,18 @@ Mit Untis kannst Du Daten als GPU-Dateien exportieren, dies sind CSV-Dateien. Je
 
 	Der Syntax zum Exportieren einer *einzelnen* GPU-Datei lautet:
 
-	`Untis <Name der gpn-Datei> /exp<xxx>[=<Name der GPU-Datei>]`
+	`Untis <Name der Untis-Datei> /exp<xxx>[=<Name der GPU-Datei>]`
 	
 	Der Syntax zum Exportieren *aller* GPU-Dateien lautet: 
 
-	`Untis <Name der gpn-Datei> /exp*[=<Name des Ausgabeordners>]`
+	`Untis <Name der Untis-Datei> /exp*[=<Name des Ausgabeordners>]`
 
 	Beispiele:
 
 	+ `"c:\Programme\Untis\2020\Untis" c:\daten\beispiel.gpn /exp001=c:\daten\GPU001.txt`
 	+ `"c:\Programme\Untis\2020\Untis" c:\daten\beispiel.gpn /exp*=c:\daten`
+	+ `"c:\Programme\Untis\2022\Untis" c:\daten\beispiel.untis /exp001=c:\daten\GPU001.txt`
+	+ `"c:\Programme\Untis\2022\Untis" c:\daten\beispiel.untis /exp*=c:\daten`
 
 3. Beim Einsatz von Untis MultiUser ist der Syntax etwas anders. 
 
@@ -52,7 +54,7 @@ Mit Untis kannst Du Daten als XML-Datei exportieren ([siehe offizielle XSD](http
 
 	Der Syntax lautet:
 
-	`Untis <Name der gpn-Datei> /xml[=<Name der XML-Datei>]`
+	`Untis <Name der Untis-Datei> /xml[=<Name der XML-Datei>]`
 	
 	Beispiel:
 
@@ -72,18 +74,19 @@ Diese Kommandozeilenbefehle sind ebenfalls im Cmdlet [[Start-UntisExport|Cmdlet-
 
 ### Backup-Datei
 
-Mit Untis MultiUser kannst Du eine gpn-Datei als Backup Deiner Untis-Datenbank erzeugen lassen. Du hast zwei Möglichkeiten, um eine Backupdatei zu erstellen:
+Mit Untis MultiUser kannst Du eine .gpn-Datei (ab Untis 2022 eine .untis-Datei) als Backup Deiner Untis-Datenbank erzeugen lassen. Du hast zwei Möglichkeiten, um eine Backupdatei zu erstellen:
 
-1. Du kannst das Backup interaktiv aus Untis heraus erstellen (siehe `Datei > Datenexport in gpn-Datei`). 
+1. Du kannst das Backup interaktiv aus Untis heraus erstellen (siehe `Datei > Datenexport in gpn-Datei` bzw. `Datei > Datenexport in untis-Datei`). 
 
 2. Du kannst die Kommandozeile nutzen, um diese Aufgabe zu automatisieren. 
 
 	Der Syntax lautet:
 
-	`Untis DB~<Schulnummer>~<Schuljahr>~<Version> /backup[=<Name der gpn-Datei>] /user=<Benutzer> /pw=<Kennwort>`
+	`Untis DB~<Schulnummer>~<Schuljahr>~<Version> /backup[=<Name der Untis-Datei>] /user=<Benutzer> /pw=<Kennwort>`
 
-	Beispiel:
+	Beispiele:
 
 	+ `"c:\Programme\Untis\2020\Untis" DB~12345~2020-2021~1 /backup=c:\daten\backup.gpn /user=Administrator /pw=qwertz` 
+	+ `"c:\Programme\Untis\2022\Untis" DB~12345~2021-2022~1 /backup=c:\daten\backup.untis /user=Administrator /pw=qwertz` 
 
 Dieser Kommandozeilenbefehl ist im Cmdlet [[Start-UntisBackup|Cmdlet-Start-UntisBackup]] gekapselt.
