@@ -20,7 +20,9 @@ Mehr Infos zum Cmdlet `Set-ExecutionPolicy` findest Du in der [Microsoft-Dokumen
 
 ## Microsoft PowerShell 5.1
 
-**PowerShell 5 ist ab Windows 2016 bzw. ab Windows 10 bereits vorinstalliert**, für ältere Windows-Systeme (Windows 7 Service Pack 1, Windows 8.1, Windows Server 2008 R2, Windows Server 2012, Windows Server 2012 R2) muss das Windows Management Framework 5.1 installiert werden:
+**PowerShell 5 ist ab Windows 2016 bzw. ab Windows 10 bereits vorinstalliert**.
+
+Für ältere Windows-Systeme (Windows 7 Service Pack 1, Windows 8.1, Windows Server 2008 R2, Windows Server 2012, Windows Server 2012 R2) muss das Windows Management Framework 5.1 installiert werden:
 
 1. Installiere die .NET Framework Runtime (4.5 oder höher): https://dotnet.microsoft.com/download
 
