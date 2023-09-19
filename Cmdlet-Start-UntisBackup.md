@@ -6,7 +6,7 @@ Erstellt eine gpn-Backupdatei für eine Untis-Datenbank (nur Untis MultiUser)
 Start-UntisBackup 
     -SchoolNo <String>
     -SchoolYear <String>
-    -Version <Int>
+    [-Version <Int>]
     -User <String>
     -Password <SecureString>
     -BackupFile <String>
