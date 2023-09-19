@@ -7,7 +7,7 @@ Start-UntisExport
     -File <String>
     [-Date <DateTime>]
     [-BackupFile <String>]
-    [-OutputType <OutputType[]>]
+    -OutputType <OutputType[]>
     [-OutputFolder <String>]
 ```
 ```
@@ -19,7 +19,7 @@ Start-UntisExport
     -Password <SecureString>
     [-Date <DateTime>]
     [-BackupFile <String>]
-    [-OutputType <OutputType[]>]
+    -OutputType <OutputType[]>
     [-OutputFolder <String>]
 ```
 
