@@ -7,20 +7,20 @@ Start-UntisExport
     -File <String>
     [-Date <DateTime>]
     [-BackupFile <String>]
-    [-OutputFolder] <String>
-    [-OutputType] <OutputType[]>
+    [-OutputType <OutputType[]>]
+    -OutputFolder <String>
 ```
 ```
 Start-UntisExport 
     -SchoolNo <String>
     -SchoolYear <String>
-    [-Version <Int>]
-    [-User] <String>
-    [-Password] <SecureString>
+    -Version <Int>
+    -User <String>
+    [-Password <SecureString>]
     [-Date <DateTime>]
     [-BackupFile <String>]
-    [-OutputFolder] <String>
-    [-OutputType] <OutputType[]>
+    [-OutputType <OutputType[]>]
+    -OutputFolder <String>
 ```
 
 ## Beschreibung
