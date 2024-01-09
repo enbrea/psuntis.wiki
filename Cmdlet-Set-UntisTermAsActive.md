@@ -10,7 +10,7 @@ Set-UntisTermAsActive
 
 ## Beschreibung
 
-Das Cmdlet `Set-UntisTermAsActive` markiert die übergebene Periode als aktiv in einer gpn-Datei. Diee gpn-Datei wird also aktualisiert. Unterstützt werden Untis in den Versionen 2017 bis 2021.
+Das Cmdlet `Set-UntisTermAsActive` markiert die übergebene Periode als aktiv in einer gpn-Datei. Die gpn-Datei wird also aktualisiert.
 
 :fire: Bitte **IMMER ein Backup** der gpn-Datei erstellen, bevor Du `Set-UntisTermAsActive` ausprobierst. Das Format von gpn-Dateien ist proprietär, kann sich also jederzeit ändern.
 
