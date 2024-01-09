@@ -14,7 +14,7 @@ Start-UntisBackup
 
 ## Beschreibung
 
-Das Cmdlet `Start-UntisBackup` kapselt den Untis-Komandozeilenbefehl zum Erstellen einer Backupdatei beim Einsatz von Untis MultiUser. `Start-UntisBackup` unterstützt Untis MultiUser in den Versionen 2017 bis 2023.
+Das Cmdlet `Start-UntisBackup` kapselt den Untis-Komandozeilenbefehl zum Erstellen einer Backupdatei beim Einsatz von Untis MultiUser. `Start-UntisBackup` unterstützt Untis MultiUser in den Versionen 2017 bis 2024.
 
 Konnte keine Backupdatei erstellt werden, gibt `Start-UntisBackup` eine Fehlermeldung aus.
 
