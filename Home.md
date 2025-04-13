@@ -56,7 +56,7 @@ Diese Kommandozeilenbefehle sind im Cmdlet [[Start-UntisExport|Cmdlet-Start-Unti
 	
 ### XML-Export 
 
-Mit Untis kannst Du Daten als XML-Datei exportieren ([siehe offizielle XSD](https://platform.untis.at/downloads/xsd/XmlInterface-3.1.xsd)). Du hast zwei Möglichkeiten, um eine XML-Datei mit Untis zu erstellen.
+Mit Untis kannst Du Daten als XML-Datei exportieren ([siehe offizielle XSD](https://www.untis.at/fileadmin/downloads/xsd/XmlInterface-3.5.xsd)). Du hast zwei Möglichkeiten, um eine XML-Datei mit Untis zu erstellen.
 
 #### 1. Interaktiv
 
