@@ -11,7 +11,8 @@ Get-UntisTerms
 
 Das Cmdlet `Get-UntisTerms` liest alle definierten Perioden in einer gpn-Datei aus.
 
-:fire: Bitte teste `Get-UntisTerms` vor jedem Einsatz mit eigenen Daten, da die Daten direkt aus der gpn-Datei extrahiert werden. Das Format von gpn-Dateien ist proprietär, kann sich also jederzeit ändern.
+> [!IMPORTANT]
+> Bitte teste `Get-UntisTerms` vor jedem Einsatz mit eigenen Daten, da die Daten direkt aus der gpn-Datei extrahiert werden. Das Format von gpn-Dateien ist proprietär, kann sich also jederzeit ändern.
 
 ## Beispiele
 
