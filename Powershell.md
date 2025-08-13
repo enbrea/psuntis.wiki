@@ -6,11 +6,11 @@ PsUntis läuft unter Microsoft PowerShell 7 und PowerShell 5.1. Eine kurze Einf�
 
 PowerShell 7 ist nicht Bestandteil von Windows, muss also explizit installiert werden:
 
-1. Lade die [aktuelle Windows-Version von PowerShell 7 auf GitHub](https://github.com/PowerShell/PowerShell/releases) herunter. In der Regel wird dies das MSI-Paket für Windows 64bit sein (z.B. `PowerShell-7.5.0-win-x64.msi`).
+1. Lade die [aktuelle Windows-Version von PowerShell 7 auf GitHub](https://github.com/PowerShell/PowerShell/releases) herunter. In der Regel wird dies das MSI-Paket für Windows 64bit sein (z.B. `PowerShell-7.5.2-win-x64.msi`).
 
 2. Starte das MSI-Paket auf Deinem Computer und folge den Anweisungen.
 
-Die Ausführung von PowerShell-Skripten unter Windows 10 ist standardmäßig nicht erlaubt. Dies kann man als Administrator jedoch ändern:
+Die Ausführung von PowerShell-Skripten unter Windows 11 und 10 ist standardmäßig nicht erlaubt. Dies kann man als Administrator jedoch ändern:
 
 1. Starte PowerShell als Administrator: `Start > PowerShell > PowerShell 7 (x64)`
 
@@ -28,7 +28,7 @@ Für ältere Windows-Systeme (Windows 7 Service Pack 1, Windows 8.1, Windows Ser
 
 2. Installiere das Windows Management Framework 5.1 (enthält Microsoft PowerShell 5.1): https://www.microsoft.com/en-us/download/details.aspx?id=54616
 
-Die Ausführung von PowerShell-Skripten unter Windows 10 ist standardmäßig nicht erlaubt. Dies kann man als Administrator jedoch ändern:
+Die Ausführung von PowerShell-Skripten unter Windows 11 und 10 ist standardmäßig nicht erlaubt. Dies kann man als Administrator jedoch ändern:
 
 1. Starte PowerShell als Administrator: `Start > Windows PowerShell > Windows PowerShell`
 
